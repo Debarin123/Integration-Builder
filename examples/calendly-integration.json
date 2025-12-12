@@ -1,0 +1,33 @@
+{
+  "name": "calendly",
+  "baseUrl": "https://api.calendly.com",
+  "authType": "BEARER_TOKEN",
+  "authConfig": "{\"token\": \"YOUR_CALENDLY_TOKEN_HERE\"}",
+  "endpoints": [
+    {
+      "name": "List Users",
+      "httpMethod": "GET",
+      "path": "/users",
+      "supportsPagination": true,
+      "paginationType": "CURSOR",
+      "fieldMappings": [
+        {
+          "apiField": "uri",
+          "internalField": "userId",
+          "dataType": "STRING"
+        },
+        {
+          "apiField": "name",
+          "internalField": "name",
+          "dataType": "STRING"
+        },
+        {
+          "apiField": "email",
+          "internalField": "email",
+          "dataType": "STRING"
+        }
+      ]
+    }
+  ]
+}
+
